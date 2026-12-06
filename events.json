@@ -1,0 +1,28 @@
+{
+  "onset": {
+    "Description": "Event onset time relative to start of continuous recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Event category decoded from the TMSi Marker channel using upstream figshare:17283917 scripts (tbs_rseeg_events.m, tbs_tmseeg_trigger.m).",
+    "Levels": {
+      "rest_block": "4-minute eyes-open resting-state EEG block (Marker == 245, duration 230-250 s).",
+      "tms_pulse": "Single-pulse TMS trigger (falling edge to Marker == 246).",
+      "marker_0": "Raw Marker channel transition to 0; not documented upstream.",
+      "marker_236": "Raw Marker channel transition to 236; not documented upstream.",
+      "marker_237": "Raw Marker channel transition to 237; not documented upstream.",
+      "marker_248": "Raw Marker channel transition to 248; not documented upstream.",
+      "marker_250": "Raw Marker channel transition to 250; not documented upstream."
+    }
+  },
+  "value": {
+    "Description": "Integer Marker channel value recorded at the transition."
+  },
+  "block": {
+    "Description": "Within-session experimental block label assigned by upstream scripts (RSpre1..RSpost3 for rest_block; pre, post1..post3 for tms_pulse)."
+  }
+}

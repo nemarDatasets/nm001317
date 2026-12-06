@@ -1,0 +1,32 @@
+{
+  "Name": "sourcedata (raw EEG files) from the study \"effects of TBS of the DLPFC with TMS-EEG\"",
+  "Version": "1.0.0",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Stevan Nikolin",
+    "Tjeerd Boonstra",
+    "Adriano Henrique De Matos Moffa"
+  ],
+  "HowToAcknowledge": "Please cite Nikolin et al. (2022) Scientific Data / Figshare+ doi:10.25452/figshare.plus.19294641.v2 and doi:10.1038/s41597-022-01820-6.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-022-01820-6",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9681877/"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.25452/figshare.plus.19294641.v2",
+      "URL": "https://doi.org/10.25452/figshare.plus.19294641.v2"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "TMS-EEG FieldTrip-to-BIDS BrainVision pipeline (nemar-digestion-framework)",
+      "Description": "Converted continuous 2048 Hz TMSi Refa 64-ch EEG + ECG + EOG FieldTrip MAT recordings to BIDS BrainVision with measurement dates/paths stripped and Marker events extracted per upstream MATLAB scripts."
+    }
+  ],
+  "EthicsApprovals": [
+    "Written informed consent was obtained from all participants prior to starting the study, which was approved by the University of New South Wales Human Research Ethics Committee (HC17765)."
+  ]
+}

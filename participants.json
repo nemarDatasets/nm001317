@@ -1,0 +1,77 @@
+{
+  "participant_id": {
+    "Description": "Anonymized participant identifier (sub-01..sub-24)."
+  },
+  "age": {
+    "Description": "Participant age.",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant biological sex.",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "education_years": {
+    "Description": "Years of formal education.",
+    "Units": "years"
+  },
+  "head_circ_cm": {
+    "Description": "Head circumference.",
+    "Units": "cm"
+  },
+  "nasion_inion_cm": {
+    "Description": "Nasion-to-inion scalp distance.",
+    "Units": "cm"
+  },
+  "tragus_to_tragus_cm": {
+    "Description": "Tragus-to-tragus scalp distance.",
+    "Units": "cm"
+  },
+  "eeg_cap_size": {
+    "Description": "EasyCap cap size."
+  },
+  "rmt_coil_angle_deg": {
+    "Description": "TMS coil angle.",
+    "Units": "degrees"
+  },
+  "rmt_scalp_pct_mso": {
+    "Description": "Resting motor threshold on scalp.",
+    "Units": "%MSO"
+  },
+  "rmt_spacer_pct_mso": {
+    "Description": "Resting motor threshold with coil spacer.",
+    "Units": "%MSO"
+  },
+  "tbs_intensity_pct_mso": {
+    "Description": "Theta-burst stimulation intensity.",
+    "Units": "%MSO"
+  },
+  "tep_intensity_pct_mso": {
+    "Description": "Single-pulse TMS-evoked potential intensity.",
+    "Units": "%MSO"
+  },
+  "s1_cond": {
+    "Description": "Session 1 stimulation condition (itbs, ctbs, or sham)."
+  },
+  "s2_cond": {
+    "Description": "Session 2 stimulation condition (itbs, ctbs, or sham)."
+  },
+  "s3_cond": {
+    "Description": "Session 3 stimulation condition (itbs, ctbs, or sham)."
+  },
+  "s4_cond": {
+    "Description": "Session 4 stimulation condition (itbs, ctbs, or sham)."
+  },
+  "s5_cond": {
+    "Description": "Session 5 stimulation condition (itbs, ctbs, or sham)."
+  },
+  "n_sessions": {
+    "Description": "Number of EEG sessions present upstream and converted."
+  },
+  "duration_hours": {
+    "Description": "Total continuous EEG recording duration across converted sessions.",
+    "Units": "h"
+  }
+}

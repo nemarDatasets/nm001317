@@ -1,0 +1,22 @@
+{
+  "TaskName": "tbstmseeg",
+  "Manufacturer": "TMSi",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 2048.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3906.90625,
+  "RecordingType": "continuous",
+  "EEGReference": "common average",
+  "EEGGround": "Fpz",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "Refa",
+  "CapManufacturer": "EasyCap",
+  "CapManufacturersModelName": "64-channel 10-20 Ag-AgCl TMS-compatible cap",
+  "TaskDescription": "Continuous session containing 4-minute eyes-open resting-state EEG blocks (pre/post) and 100-pulse single-pulse TMS-EEG blocks (Pre, T2, T15, T30) before and after iTBS, cTBS, or sham TBS to left DLPFC."
+}
