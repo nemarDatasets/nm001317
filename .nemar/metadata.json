@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "sourcedata (raw EEG files) from the study \"effects of TBS of the DLPFC with TMS-EEG\"",
+  "description": "A BIDS-formatted derivative of continuous TMS-EEG recordings from 24 healthy adults who received intermittent, continuous, and sham theta burst stimulation (iTBS, cTBS, sham) over the left dorsolateral prefrontal cortex across up to five crossover sessions. Recordings were made at 2048 Hz with a 64-channel EEG cap plus ECG and EOG channels. Of 120 planned sessions (24 participants x 5), 116 are present. Four sessions are absent: sub-08 ses-05 and sub-17 ses-02 (missing upstream session archives), sub-15 ses-03 (missing upstream per participants.csv), and sub-10 ses-05 (excluded or truncated upstream because of technical issues). The data support investigation of the neuromodulatory effects of TBS on cortical activity. The original study (Nikolin et al., 2022; Moffa et al., Scientific Data) also credits Ashley Wang, Donel Martin, and Colleen Loo.",
+  "methods_description": "Continuous 2048 Hz recordings were acquired with a TMSi Refa amplifier (64 EEG channels in a 10-20 EasyCap layout, grounded at Fpz, common-average reference), plus 1 ECG and 2 EOG channels. Participants received iTBS, cTBS, or sham TBS to the left DLPFC in crossover sessions. Original FieldTrip MAT files were converted to BIDS BrainVision format with dates and times removed.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Stevan Nikolin": {
       "orcid": "0000-0003-4440-9273"
@@ -12,6 +17,39 @@
       "orcid": "0000-0002-4365-9046"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "TMS-EEG"
+    },
+    {
+      "term": "theta burst stimulation"
+    },
+    {
+      "term": "dorsolateral prefrontal cortex"
+    },
+    {
+      "term": "sham"
+    },
+    {
+      "term": "crossover"
+    },
+    {
+      "term": "neuromodulation"
+    },
+    {
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.25452/figshare.plus.19294641.v2",
@@ -34,14 +72,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "sourcedata (raw EEG files) from the study \"effects of TBS of the DLPFC with TMS-EEG\"",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "233 GB (234 files)"
   ],
@@ -54,31 +89,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Continuous raw TMS-EEG recordings from 24 healthy adults who received intermittent theta burst stimulation (iTBS), continuous theta burst stimulation (cTBS), and sham TBS over the left dorsolateral prefrontal cortex in a crossover design of up to five sessions. Data were acquired at 2048 Hz with a 64-channel EEG cap plus ECG and EOG channels, and are provided in BIDS BrainVision format. The dataset supports investigation of the neuromodulatory effects of TBS on cortical activity.",
-  "methods_description": "Recordings used a TMSi Refa amplifier at 2048 Hz with 64 EEG channels in a 10-20 EasyCap layout, grounded at Fpz with a common-average reference, plus 1 ECG channel and 2 EOG channels (vertical and lateral). Participants received iTBS, cTBS, or sham TBS to the left DLPFC across crossover sessions. Original FieldTrip MAT files were converted to BIDS BrainVision (IEEE_FLOAT_32) with dates and paths removed and stimulation markers extracted as events.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "TMS-EEG"
-    },
-    {
-      "term": "theta burst stimulation"
-    },
-    {
-      "term": "dorsolateral prefrontal cortex"
-    },
-    {
-      "term": "Transcranial Magnetic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "9dfac2a55f6fcfd9eeecd5266d451340847412e7ec3660a22e893473773c9013"
+  "source_hash": "9f9b6671e791f2ad9f0d8e486e2abe8582a069f95498aef496a944ea0721af65"
 }
