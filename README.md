@@ -13,3 +13,11 @@ Converted all raw FieldTrip `.mat` session recordings (`sub-*_ses-*_sourcedata.m
 
 ## Ethics
 Written informed consent was obtained from all participants prior to starting the study, which was approved by the University of New South Wales Human Research Ethics Committee (HC17765).
+
+## Session Completeness Note
+
+Across 24 participants x 5 sessions (120 planned), 116 sessions are present: 4 sessions are absent or truncated upstream (`sub-08` `ses-05`, `sub-10` `ses-05`, `sub-15` `ses-03`, and `sub-17` `ses-02`, reconciling the paper's note of 1 session excluded due to technical issues alongside 3 missing/truncated upstream session archives).
+
+## Derivatives
+
+Light QC summary metrics (`report.html`, `summary.json`, `details.tsv`, `README.md`) are stored in `derivatives/neuralreport/`.

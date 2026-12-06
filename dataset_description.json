@@ -1,6 +1,6 @@
 {
   "Name": "sourcedata (raw EEG files) from the study \"effects of TBS of the DLPFC with TMS-EEG\"",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -17,7 +17,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.25452/figshare.plus.19294641.v2",
-      "URL": "https://doi.org/10.25452/figshare.plus.19294641.v2"
+      "URL": "https://doi.org/10.25452/figshare.plus.19294641.v2",
+      "Version": "2"
     }
   ],
   "GeneratedBy": [

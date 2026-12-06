@@ -1,2 +1,5 @@
+1.0.1 2026-12-06
+  - Added SourceDatasets Version 2, documented all 4 missing/truncated sessions (including sub-10 ses-05) for 116/120 sessions, and added derivatives/neuralreport/ section to README.md.
+
 1.0.0 2026-12-06
   - Converted continuous 2048 Hz TMSi Refa TMS-EEG + resting-state EEG recordings from Figshare+ doi:10.25452/figshare.plus.19294641.v2 (CC0-1.0) to BIDS BrainVision.
