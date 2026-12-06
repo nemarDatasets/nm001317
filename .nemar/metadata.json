@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Stevan Nikolin": {
+      "orcid": "0000-0003-4440-9273"
+    },
+    "Tjeerd Boonstra": {
+      "orcid": "0000-0002-6969-7243"
+    },
+    "Adriano Henrique De Matos Moffa": {
+      "orcid": "0000-0002-4365-9046"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.25452/figshare.plus.19294641.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-022-01820-6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001317",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001317",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "sourcedata (raw EEG files) from the study \"effects of TBS of the DLPFC with TMS-EEG\"",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "233 GB (234 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Continuous raw TMS-EEG recordings from 24 healthy adults who received intermittent theta burst stimulation (iTBS), continuous theta burst stimulation (cTBS), and sham TBS over the left dorsolateral prefrontal cortex in a crossover design of up to five sessions. Data were acquired at 2048 Hz with a 64-channel EEG cap plus ECG and EOG channels, and are provided in BIDS BrainVision format. The dataset supports investigation of the neuromodulatory effects of TBS on cortical activity.",
+  "methods_description": "Recordings used a TMSi Refa amplifier at 2048 Hz with 64 EEG channels in a 10-20 EasyCap layout, grounded at Fpz with a common-average reference, plus 1 ECG channel and 2 EOG channels (vertical and lateral). Participants received iTBS, cTBS, or sham TBS to the left DLPFC across crossover sessions. Original FieldTrip MAT files were converted to BIDS BrainVision (IEEE_FLOAT_32) with dates and paths removed and stimulation markers extracted as events.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "TMS-EEG"
+    },
+    {
+      "term": "theta burst stimulation"
+    },
+    {
+      "term": "dorsolateral prefrontal cortex"
+    },
+    {
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "9dfac2a55f6fcfd9eeecd5266d451340847412e7ec3660a22e893473773c9013"
+}
