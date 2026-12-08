@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001317-blue)](https://doi.org/10.82901/nemar.nm001317)
+
 # sourcedata (raw EEG files) from the study "effects of TBS of the DLPFC with TMS-EEG"
 
 Source repository: https://doi.org/10.25452/figshare.plus.19294641.v2 (DOI: 10.25452/figshare.plus.19294641.v2). Licence: CC0-1.0.
