@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "sourcedata (raw EEG files) from the study \"effects of TBS of the DLPFC with TMS-EEG\"",
-  "description": "A BIDS-formatted derivative of continuous TMS-EEG recordings from 24 healthy adults who received intermittent, continuous, and sham theta burst stimulation (iTBS, cTBS, sham) over the left dorsolateral prefrontal cortex across up to five crossover sessions. Recordings were made at 2048 Hz with a 64-channel EEG cap plus ECG and EOG channels. Of 120 planned sessions (24 participants x 5), 116 are present. Four sessions are absent: sub-08 ses-05 and sub-17 ses-02 (missing upstream session archives), sub-15 ses-03 (missing upstream per participants.csv), and sub-10 ses-05 (excluded or truncated upstream because of technical issues). The data support investigation of the neuromodulatory effects of TBS on cortical activity. The original study (Nikolin et al., 2022; Moffa et al., Scientific Data) also credits Ashley Wang, Donel Martin, and Colleen Loo.",
-  "methods_description": "Continuous 2048 Hz recordings were acquired with a TMSi Refa amplifier (64 EEG channels in a 10-20 EasyCap layout, grounded at Fpz, common-average reference), plus 1 ECG and 2 EOG channels. Participants received iTBS, cTBS, or sham TBS to the left DLPFC in crossover sessions. Original FieldTrip MAT files were converted to BIDS BrainVision format with dates and times removed.",
+  "description": "This dataset provides continuous 2048 Hz TMS-EEG recordings (64 EEG channels, ECG, and two EOG channels) from 24 healthy adults. Each participant took part in up to five crossover sessions of intermittent, continuous, and sham theta burst stimulation (TBS) applied to the left dorsolateral prefrontal cortex. The recordings are the raw source data, converted to BIDS BrainVision format from the original FieldTrip files. Of 120 planned sessions (24 participants x 5), 116 are present; sub-08 ses-05, sub-10 ses-05, sub-15 ses-03 and sub-17 ses-02 are missing or truncated upstream. The associated Scientific Data paper (Moffa et al., 2022) and the upstream dataset description also credit Ashley Wang, Donel Martin and Colleen Loo as contributors.",
+  "methods_description": "EEG was recorded with a TMSi Refa amplifier at 2048 Hz using a 64-channel 10-20 EasyCap layout, grounded at Fpz with common-average reference, plus ECG and vertical and lateral EOG channels. Participants received iTBS, cTBS, or sham TBS to the left DLPFC in a crossover design. Original FieldTrip MAT files were converted to BIDS BrainVision (IEEE_FLOAT_32) with dates and paths removed and marker events extracted.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,13 +31,16 @@
       "term": "dorsolateral prefrontal cortex"
     },
     {
-      "term": "sham"
+      "term": "intermittent theta burst stimulation"
     },
     {
-      "term": "crossover"
+      "term": "continuous theta burst stimulation"
     },
     {
-      "term": "neuromodulation"
+      "term": "sham stimulation"
+    },
+    {
+      "term": "crossover design"
     },
     {
       "term": "Transcranial Magnetic Stimulation",
@@ -87,7 +90,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "9f9b6671e791f2ad9f0d8e486e2abe8582a069f95498aef496a944ea0721af65"
+  "source_hash": "4b3e8c4b06e37c14efc5aec415723593ac8bf5fdcea4a74741a05fee04a7694c"
 }
