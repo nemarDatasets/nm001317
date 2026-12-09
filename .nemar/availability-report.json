@@ -1,0 +1,22 @@
+{
+  "dataset_id": "nm001317",
+  "version": "1.0.1",
+  "generated_at": "2026-12-09T03:00:22.752Z",
+  "source": null,
+  "complete": false,
+  "completeness": {
+    "files_present": 232,
+    "files_declared": 233,
+    "bytes_present": 249779833585,
+    "bytes_declared": 249788764231,
+    "pct_bytes": 0.999964247206925
+  },
+  "missing": [
+    {
+      "path": "sub-02/ses-02/eeg/sub-02_ses-02_task-tbstmseeg_eeg.eeg",
+      "key": "SHA256E-s2247525720--a56781f04d3de80f2103babc96bffe0bed7a56b8c5778e2dd01ff2210cd8d400.eeg",
+      "declared_size": 2247525720,
+      "reason": "absent"
+    }
+  ]
+}
